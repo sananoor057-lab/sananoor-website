@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Sana Noor (@sananoor_69)</title>
+  <meta name="description" content="Privacy Policy describing TikTok OAuth authorization, local token encryption, and data handling for Sana Noor (@sananoor_69).">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span>Sana Noor</span>
+        <span class="brand-badge">@sananoor_69</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms of Service</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container doc-wrap">
+    <h1>Privacy Policy</h1>
+    <div class="doc-meta">Effective Date: December 8, 2026 &bull; Account: Sana Noor (@sananoor_69)</div>
+
+    <h2>1. Overview</h2>
+    <p>
+      This Privacy Policy explains how the <strong>Sana Noor</strong> TikTok automation project handles
+      TikTok authorization credentials, content data, and video metrics for the
+      <a href="https://www.tiktok.com/@sananoor_69" target="_blank" rel="noopener noreferrer">@sananoor_69</a>
+      account.
+    </p>
+
+    <h2>2. Data Accessed via TikTok OAuth</h2>
+    <p>
+      When the account owner authorizes the application through TikTok's official OAuth 2.0 flow, the
+      system requests the following scopes:
+    </p>
+    <ul>
+      <li><code>user.info.basic</code> &mdash; Basic account identification for the authorized TikTok user.</li>
+      <li><code>video.upload</code> &amp; <code>video.publish</code> &mdash; Uploading and publishing approved media and captions via TikTok's Content Posting API v2, and checking publication status.</li>
+      <li><code>video.list</code> &mdash; Reading basic video performance metrics (views, likes, comments, and shares) for posts published by the account.</li>
+    </ul>
+
+    <h2>3. Credentials &amp; Token Storage</h2>
+    <ul>
+      <li><strong>No Passwords Collected:</strong> The system never asks for, collects, or stores TikTok account passwords or browser session cookies.</li>
+      <li><strong>Local Encrypted Token Storage:</strong> OAuth access tokens and refresh tokens are stored locally on the operator's Windows machine in <code>content_database/.tiktok_tokens.dpapi</code>, encrypted at rest using the Windows Data Protection API (DPAPI) for the local Windows user account.</li>
+      <li><strong>Token Refresh:</strong> Expired access tokens are refreshed locally using TikTok's official OAuth <code>refresh_token</code> endpoint.</li>
+    </ul>
+
+    <h2>4. Local Content &amp; Analytics Storage</h2>
+    <p>
+      Generated Urdu poetry, rendered image/video file paths, captions, hashtags, scheduling
+      records, audit logs, and synced video metrics are stored locally in an SQLite database
+      (<code>content_database/content.db</code>) on the operator's machine. This static website does
+      not use cookies, third-party advertising trackers, or external user databases.
+    </p>
+
+    <h2>5. Data Sharing</h2>
+    <p>
+      Media files, captions, and OAuth requests are transmitted only to TikTok's official API
+      endpoints (<code>open.tiktokapis.com</code> / <code>www.tiktok.com</code>) when publishing or
+      syncing analytics. Data is not sold or shared with third-party data brokers.
+    </p>
+
+    <h2>6. Revoking Access &amp; Deleting Local Data</h2>
+    <p>
+      The account owner can revoke the application's access at any time in TikTok's Security and
+      Permissions settings, and can delete local tokens and database files directly from the host
+      machine.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      For privacy inquiries regarding this project, please contact via the official TikTok profile:
+      <a href="https://www.tiktok.com/@sananoor_69" target="_blank" rel="noopener noreferrer">https://www.tiktok.com/@sananoor_69</a>.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>Sana Noor (@sananoor_69)</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://www.tiktok.com/@sananoor_69" target="_blank" rel="noopener noreferrer">TikTok Profile</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
